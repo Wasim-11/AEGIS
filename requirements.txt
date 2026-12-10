@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+google-genai
+yfinance
+pandas
+numpy
+requests
+feedparser
+python-dotenv
+pydantic
+pytest
+httpx
